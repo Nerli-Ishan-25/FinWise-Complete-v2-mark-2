@@ -146,7 +146,7 @@ npm run dev
 
 ### 🧪 Test Credentials
 Use these to explore the app with pre-populated data:
-- **Email**: `ishan25@gmail.com`
+- **Email**: `india65@gmail.com`
 - **Password**: `12345678`
 
 ---
