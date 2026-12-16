@@ -9,7 +9,7 @@ Welcome to **FinWise**, your AI-powered wealth management and budgeting companio
 ![Demo 7](./app-demo/1.png)
 ![Demo 8](./app-demo/8.png)
 ![Demo 9](./app-demo/9.png)
-![Demo 10](./app-demo/10.png)
+![Demo 10](./app-demo/10.png
 ![Demo 11](./app-demo/11.png)
 ![Demo 12](./app-demo/12.png)
 ![Demo 13](./app-demo/13.png)
