@@ -175,8 +175,7 @@ export default function Dashboard() {
             <div style={{textAlign:"center",fontSize:12,color:"var(--text-secondary)",marginTop:8}}>Add assets to see net worth growth</div>
           )}
         </div>
-
-        {/* Recent Transactions */}
+      {/* Recent Transactions */}
         <div className="chart-card">
           <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:4}}>
             <div className="chart-title" style={{marginBottom:0}}>🧾 Recent Transactions</div>
